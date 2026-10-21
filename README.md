@@ -9,10 +9,12 @@
 ---
 
 ### 👨‍💻 About Me
-- 🎓 I'm currently in my 5th semester studying **Informatics Engineering** at **Universitas Harkat Negeri**.
-- 💻 I love building web and mobile applications, from structuring database architectures to crafting interactive user interfaces.
-- 🚀 Currently exploring digital image processing, steganography (LSB), and advancing my mobile programming skills.
-- 📫 How to reach me: **isman.faizal2006@gmail.com**
+
+A dedicated Informatics Engineering student (5th Semester) at Universitas Harkat Negeri, specializing in both web and mobile application development. I enjoy the entire software lifecycle—from structuring robust database architectures to delivering interactive user experiences.
+
+Currently, I am expanding my technical boundaries by exploring digital image processing and LSB steganography, alongside sharpening my expertise in modern mobile frameworks. I am always open to discussing technology, collaborative projects, or software engineering opportunities.
+
+**Let's connect:** isman.faizal2006@gmail.com • [LinkedIn](https://www.linkedin.com/in/faizal-isman-39092432b/?isSelfProfile=true)
 
 ### 🛠️ Tech Stack & Tools
 
