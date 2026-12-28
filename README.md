@@ -24,8 +24,6 @@ I'm a 5th-semester Informatics Engineering student at **Universitas Harkat Neger
 ### 📱 Rekophone
 A smartphone e-commerce and recommendation web app that uses Multi-Criteria Decision Making (**SAW, WP, TOPSIS**), with an admin dashboard and role-protected routes.
 
-`React` `TypeScript` `Vite` `Express` `Prisma` `TiDB`
-
 ### 📊 Vibr
 A social media content management app with scheduled posting and sentiment analysis.
 
