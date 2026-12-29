@@ -18,14 +18,6 @@ I'm a 5th-semester Informatics Engineering student at **Universitas Harkat Neger
 - 🌱 Sharpening my skills in **modern mobile frameworks**
 - 💬 Open to tech discussions, collaborations, and software engineering opportunities
 
-## 🚀 Featured Projects
-
-### 📱 Rekophone
-A smartphone e-commerce and recommendation web app that uses Multi-Criteria Decision Making (**SAW, WP, TOPSIS**), with an admin dashboard and role-protected routes.
-
-### 📊 Vibr
-A social media content management app with scheduled posting and sentiment analysis.
-
 ## 🛠️ Tech Stack
 
 **Languages**
